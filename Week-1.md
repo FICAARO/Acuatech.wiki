@@ -1,5 +1,3 @@
-# Weekly 1
-
 For the first week we discussed about the base of the project we previously had, what aspects we want to maintain and what new things we'll add in the future.
 
 We decided on a (large) list of features we would like to include in the project, this features are subject to change but they shows the main idea for the project. We hand-picked a couple to show as an example:
