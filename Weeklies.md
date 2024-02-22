@@ -19,10 +19,7 @@ Finally, for the project structure, we decided to pick a leader for each side of
 
 #  Week 2
 
-
-## Product visión:
-
-[Vision](https://github.com/FICAARO/TiendaPeces/blob/main/docs/Vision.png?raw=true)
+**Product visión:** [Vision](https://github.com/FICAARO/TiendaPeces/blob/main/docs/Vision.png?raw=true)
 
 Aquatech is a software development service for aquarium enthusiasts who have to manage their aquariums effortlessly. It is called Aquatech and is designed to address the need for easy aquarium management. Unlike its main competitor, our product, Aquatech, stands out with its comprehensive solution for smart home aquarium automation, fish health monitoring, and a thriving community. This unique combination provides a competitive differential, offering users a seamless and enjoyable experience. Aquatech is the ideal choice for those who seek a user-friendly interface and advanced features, making aquarium management a breeze.
 
@@ -46,14 +43,10 @@ Victor has been adapting the back-end to fit the new requirements. Currently he 
 
 ## Technologies
 
-## InfluxDB
+**InfluxDB**
+- We chose to make use of InfluxDB mainly because we already had easy access to a server with this database, but also because its a recommended tool for storing micro controller data since it has a storage that keeps track of insertion time, which makes it ideal when working with sensors 
 
-We chose to make use of InfluxDB mainly because we already had easy access to a server with this database, but also because its a recommended tool for storing micro controller data since it has a storage that keeps track of insertion time, which makes it ideal when working with sensors 
-
-## SAM
-
-**Image Classification:** Identifies the overall health status of a subject (healthy or diseased) based on visual features.
-
-**Image Segmentation:** Isolates specific symptoms (lesions, discoloration) for a more precise diagnosis.
-
-**Reason for Choosing Sam:** We believe Sam's advanced capabilities will make it an ideal tool for our project.
+**SAM**
+- **Image Classification:** Identifies the overall health status of a subject (healthy or diseased) based on visual features.
+- **Image Segmentation:** Isolates specific symptoms (lesions, discoloration) for a more precise diagnosis.
+- **Reason for Choosing Sam:** We believe Sam's advanced capabilities will make it an ideal tool for our project.
