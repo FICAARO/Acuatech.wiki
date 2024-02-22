@@ -19,7 +19,9 @@ Finally, for the project structure, we decided to pick a leader for each side of
 
 #  Week 2
 
-**Product visión:** [Vision](https://github.com/FICAARO/TiendaPeces/blob/main/docs/Vision.png?raw=true)
+## Product visión: 
+
+[Vision](https://github.com/FICAARO/TiendaPeces/blob/main/docs/Vision.png?raw=true)
 
 Aquatech is a software development service for aquarium enthusiasts who have to manage their aquariums effortlessly. It is called Aquatech and is designed to address the need for easy aquarium management. Unlike its main competitor, our product, Aquatech, stands out with its comprehensive solution for smart home aquarium automation, fish health monitoring, and a thriving community. This unique combination provides a competitive differential, offering users a seamless and enjoyable experience. Aquatech is the ideal choice for those who seek a user-friendly interface and advanced features, making aquarium management a breeze.
 
