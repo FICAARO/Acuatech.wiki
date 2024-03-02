@@ -52,3 +52,10 @@ Victor has been adapting the back-end to fit the new requirements. Currently he 
 - **Image Classification:** Identifies the overall health status of a subject (healthy or diseased) based on visual features.
 - **Image Segmentation:** Isolates specific symptoms (lesions, discoloration) for a more precise diagnosis.
 - **Reason for Choosing Sam:** We believe Sam's advanced capabilities will make it an ideal tool for our project.
+
+# Week 4 (revision)
+
+
+# Week 5
+
+Nicolas comes to jero house to work in electrics , we have big problem becasue the port of esp32 get broke, next day jero went to buy 2 more and load the code inside it
