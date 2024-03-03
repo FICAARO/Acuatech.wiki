@@ -58,10 +58,10 @@ Victor has been adapting the back-end to fit the new requirements. Currently he 
 
 # Week 5
 
-Nicolas comes to jero house to work in electrics , we have big problem becasue the port of esp32 get broke, next day jero went to buy 2 more and load the code inside it
+Sara has been working on the functionality and design of the home page
 
-Nicolas was work in neopixel and 
+Nicolas worked on adding ambience lights (NeoPixel) and is working on adding an access point for configurability
 
-Sara was work in home page
+Victor worked on the maintenance of the hardware we already had, we ran into a problem with a broken port of our ESP32 but we quickly replaced it
 
-we meet with the group of the subject "gestion de proyectos" 
+We also met up with our assigned "Project Management" group to discuss management stuff
