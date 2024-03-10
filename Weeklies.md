@@ -65,3 +65,16 @@ Nicolas worked on adding ambience lights (NeoPixel) and is working on adding an 
 Victor worked on the maintenance of the hardware we already had, we ran into a problem with a broken port of our ESP32 but we quickly replaced it
 
 We also met up with our assigned "Project Management" group to discuss management stuff
+
+
+# Week 6
+
+during this week we work in
+
+the fish diase clasifier, we advnace it in this repository:
+
+https://github.com/FICAARO/Health-Cam
+
+fix the navbar, and update the version of boostrap
+
+in electronics we get the error 1970, and we try to get time for the lights to program it depend of the part of the day
