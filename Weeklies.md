@@ -53,10 +53,10 @@ Victor has been adapting the back-end to fit the new requirements. Currently he 
 - **Image Segmentation:** Isolates specific symptoms (lesions, discoloration) for a more precise diagnosis.
 - **Reason for Choosing Sam:** We believe Sam's advanced capabilities will make it an ideal tool for our project.
 
-# Week 4 (revision)
+# Week 5 (revision)
 
 
-# Week 5
+# Week 6
 
 Sara has been working on the functionality and design of the home page
 
@@ -67,14 +67,10 @@ Victor worked on the maintenance of the hardware we already had, we ran into a p
 We also met up with our assigned "Project Management" group to discuss management stuff
 
 
-# Week 6
+# Week 7
 
-during this week we work in
+Victor started working on the fish disease classifier, we decided to advance in [this respository](https://github.com/FICAARO/Health-Cam) before implementing it in our current project.
 
-the fish diase clasifier, we advnace it in this repository:
+Sara continued working on the design of the website, she encountered some issues with styling the navbar but we quickly fixed it by updating the Bootstrap version
 
-https://github.com/FICAARO/Health-Cam
-
-fix the navbar, and update the version of boostrap
-
-in electronics we get the error 1970, and we try to get time for the lights to program it depend of the part of the day
+Nicolas worked on including real time on the aquarium for the auto-feeder and lights control, he encountered an issue with retreiving the time but it fixed itself the next day
