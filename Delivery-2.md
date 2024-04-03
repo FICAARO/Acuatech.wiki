@@ -6,16 +6,18 @@ Functionality preview
 
 # 1\. Architecture & Data
 
-### **1.1. Deployment Diagram**
-![diagram]()
+### 1.1. Deployment Diagram
 
-### **1.2. Component Diagram **  
+![diagram](https://raw.githubusercontent.com/jero98772/toma_nota/master/clases/proyecto_integrador/diagrama_de_despliege.drawio.png)
+
+### 1.2. Component Diagram  
 
 ![diagram](https://raw.githubusercontent.com/jero98772/toma_nota/master/clases/proyecto_integrador/component_diagram.drawio.png)
 
-### **1.3. Data Model **
+### 1.3. Data Model 
 
-![diagram](https://raw.githubusercontent.com/jero98772/toma_nota/master/clases/proyecto_integrador/diagrama_de_despliege.drawio.png)
+![diagram](https://raw.githubusercontent.com/jero98772/toma_nota/master/clases/proyecto_integrador/data_model.jpeg)
+
 
 # 2\. Mockups
 
