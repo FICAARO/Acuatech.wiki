@@ -90,6 +90,8 @@ Nicolas worked on including real time on the aquarium for the auto-feeder and li
 
 jero advanced in the creation of the map as way to visualize the acuariums in medellin
 
+sara add products to the data base and she does  a frontend for user autentication
+
 # Week 11
 
 sara meet with the people of project management, we do what they say
