@@ -53,6 +53,10 @@ Victor has been adapting the back-end to fit the new requirements. Currently he 
 - **Image Segmentation:** Isolates specific symptoms (lesions, discoloration) for a more precise diagnosis.
 - **Reason for Choosing Sam:** We believe Sam's advanced capabilities will make it an ideal tool for our project.
 
+#  Week 4 
+
+we meet with the people of project management
+
 # Week 5 (revision)
 
 
@@ -74,3 +78,22 @@ Victor started working on the fish disease classifier, we decided to advance in 
 Sara continued working on the design of the website, she encountered some issues with styling the navbar but we quickly fixed it by updating the Bootstrap version
 
 Nicolas worked on including real time on the aquarium for the auto-feeder and lights control, he encountered an issue with retreiving the time but it fixed itself the next day
+
+
+# Week 8  (revision)
+
+
+# Week 9  (Honly week)
+
+
+# Week 10  
+
+jero advanced in the creation of the map as way to visualize the acuariums in medellin
+
+# Week 11
+
+sara meet with the people of project management, we do what they say
+
+jero mix a part of frontend made by sara with the original website
+
+we get the credentials for influx server for test the domotics and iot
