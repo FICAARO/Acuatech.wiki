@@ -92,6 +92,8 @@ jero advanced in the creation of the map as way to visualize the acuariums in me
 
 sara add products to the data base and she does  a frontend for user autentication
 
+nicolas add the confiduration of the fishtank to the webserver of esp device 
+
 # Week 11
 
 sara meet with the people of project management, we do what they say
