@@ -99,3 +99,5 @@ sara meet with the people of project management, we do what they say
 jero mix a part of frontend made by sara with the original website
 
 we get the credentials for influx server for test the domotics and iot
+
+nicolas is making the dashboard for front , because we can link influx directed by hyperlink
