@@ -55,16 +55,13 @@ Victor has been adapting the back-end to fit the new requirements. Currently he 
 
 #  Week 4 
 
-we meet with the people of project management
-
-# Week 5 (revision)
-
+We met up with a group from Project Management to discuss some aspects of our project as a real world project
 
 # Week 6
 
 Sara has been working on the functionality and design of the home page
 
-Nicolas worked on adding ambience lights (NeoPixel) and is working on adding an access point for configurability
+Nicolas worked on adding ambience lights and is working on adding an access point for user configuration
 
 Victor worked on the maintenance of the hardware we already had, we ran into a problem with a broken port of our ESP32 but we quickly replaced it
 
@@ -77,29 +74,20 @@ Victor started working on the fish disease classifier, we decided to advance in 
 
 Sara continued working on the design of the website, she encountered some issues with styling the navbar but we quickly fixed it by updating the Bootstrap version
 
-Nicolas worked on including real time on the aquarium for the auto-feeder and lights control, he encountered an issue with retreiving the time but it fixed itself the next day
+Nicolas worked on including real time on the aquarium for the auto-feeder and lights control, he encountered an issue with retrieving the time but it fixed itself the next day
 
+# Week 10
 
-# Week 8  (revision)
+Victor started working on the world map as a way to visualize public aquariums located in Medellin
 
+Sara added the products to the database and started working on a an updated user authentication page
 
-# Week 9  (Honly week)
-
-
-# Week 10  
-
-jero advanced in the creation of the map as way to visualize the acuariums in medellin
-
-sara add products to the data base and she does  a frontend for user autentication
-
-nicolas add the confiduration of the fishtank to the webserver of esp device 
+Nicolas finished the user configuration of the aquarium from a web server
 
 # Week 11
 
-sara meet with the people of project management, we do what they say
+We met again with a group from Project Management to discuss the state of the project and got the credentials for a InfluxDB server to store the IoT data
 
-jero mix a part of frontend made by sara with the original website
+Victor started merging the updated front-end to the website
 
-we get the credentials for influx server for test the domotics and iot
-
-nicolas is making the dashboard for front , because we can link influx directed by hyperlink
+Nicolas started working on the personal dashboards for the website
