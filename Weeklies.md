@@ -86,8 +86,16 @@ Nicolas finished the user configuration of the aquarium from a web server
 
 # Week 11
 
-We met again with a group from Project Management to discuss the state of the project and got the credentials for a InfluxDB server to store the IoT data
+Sara met again with a group from Project Management to discuss the state of the project and got the credentials for a InfluxDB server to store the IoT data
 
 Victor started merging the updated front-end to the website
 
 Nicolas started working on the personal dashboards for the website
+
+# Week 11
+
+Nicolas Finish personal dashboard interface
+
+Sara ask to the teacher about a problem
+ 
+Victor change mixtral chat for gemmini , fix errors on draw fishtank , finish merge the updated front-end to the website
