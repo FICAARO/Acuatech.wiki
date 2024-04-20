@@ -13,7 +13,7 @@ We decided on a (large) list of features we would like to include in the project
 Finally, for the project structure, we decided to pick a leader for each side of this project, this is to ensure an order in the implementation of the features and ease communication in the moment of interaction between the sides.
 
 - **Front-end**: Sara
-- **Back-end & AI**: Victor
+- **Back-end, AI , interactive desingner, helper of Nicolas**: Victor
 - **Electronics & IoT**: Nicolas
 
 
