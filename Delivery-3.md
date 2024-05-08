@@ -32,7 +32,7 @@
 **Font**
 - Segoe UI
 
-# 3\. Retrospectiva
+# 3\. Retrospective
 
 **What Went Well:**
 1. **Software Organization:** Organizing the software part was a success, which likely helped improve efficiency and maintainability moving forward.
