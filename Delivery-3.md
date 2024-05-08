@@ -24,7 +24,7 @@
   #293033
 
 **Logo**
-- https://avatars.githubusercontent.com/u/147756061?s=200&v=4
+- ![](https://avatars.githubusercontent.com/u/147756061?s=200&v=4)
 
 **Slogan**
 - Harmony in Every Wave: Your Water World, Simplified.
