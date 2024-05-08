@@ -92,10 +92,27 @@ Victor started merging the updated front-end to the website
 
 Nicolas started working on the personal dashboards for the website
 
-# Week 11
+# Week 12
 
 Nicolas Finish personal dashboard interface
 
 Sara ask to the teacher about a problem
  
 Victor change mixtral chat for gemmini , fix errors on draw fishtank , finish merge the updated front-end to the website
+
+
+# Week 13
+
+Nicolas & Victor  work in the phisical interface  i mean in the electronics coneccions and the case
+
+Sara was working in the car user interface
+ 
+
+# Week 14
+
+Nicolas work in the lights of the fishtank and other sensors
+
+Victor was testing some relays
+
+ 
+
