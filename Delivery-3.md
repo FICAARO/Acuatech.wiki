@@ -54,6 +54,6 @@
 
 Overall, it seems like the sprint was productive, but there are always opportunities for refinement and improvement. By addressing these areas, the team can continue to build on its successes and deliver even better results in future sprints.
 
-# \. 4 video
+# 4\. video
 
 [https://eafit-my.sharepoint.com/:v:/g/personal/sdominguer_eafit_edu_co/EUg_f8cW1f9PuJa4opfRMM0BvgyQNlrrMszl-x4bCCy-rw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=n354eC](https://eafit-my.sharepoint.com/:v:/g/personal/sdominguer_eafit_edu_co/EUg_f8cW1f9PuJa4opfRMM0BvgyQNlrrMszl-x4bCCy-rw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=n354eC)
