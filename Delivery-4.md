@@ -43,6 +43,40 @@
 
 # 4. Usability analysis 
 
+Comment / Observation 
+
+Possible improvement action 
+
+For not expert people  
+
+Identify fish diases 
+
+This is improve the parading of desing 
+
+Shop a personalized fishtank 
+
+The users have to mesure it most of time with non electronics methots 
+
+Mesure the values of the fishtank 
+
+This is good beacuse can share some facts like the fishes are sick the , water temperature is high , etc... 
+
+Localize other people with fishtanks 
+
+The profesionals lights for fishtanks are soooo expensive and in the other hand this lights are sooooo cheap 
+
+Controll the lights 
+
+The before online shop have aproximate 20 employers answer a chat 
+
+Efficent asist chat and  low cost 
+
+The fish shop is a so old market that not use  
+
+A new place to sell fishes and fomentate inovation in this market 
+
+
+
 # 5. Future work 
 
 1. **Recommendation system for products with user data**: This could enhance user experience by suggesting products based on user preferences, purchase history, or behavior patterns.
