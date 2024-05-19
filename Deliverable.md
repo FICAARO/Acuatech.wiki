@@ -34,6 +34,32 @@
 
 [https://github.com/FICAARO/Acuatech](https://github.com/FICAARO/Acuatech)
 
+# ./7. Video 
+
+Add the link to the video, ensuring access (YouTube, Vimeo).  
+
+All members must appear at some point in the video.  
+
+Length of the video: Between 00:04:00 and 00:05:00 minutes. 
+
+ 
+
+Video structure:  
+
+Pitch, presented by ONE of the members [00:01:00 minutes].  
+
+Team members  
+
+Project name  
+
+Problem  
+
+Solution  
+
+Evidence of the application's operation, highlighting the most important functionalities [00:03:00 minutes].  
+
+Evidence of the Product Owner's and/or potential users' perceptions [00:01:00 minutes].  
+
 # ./8. Project Management 
 
  
