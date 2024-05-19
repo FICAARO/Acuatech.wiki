@@ -1,8 +1,8 @@
 # 1. Project requirements 
 
 
-| Requirement | Identifier | Requirement                      | Developed (Yes / No) |
-|-------------|-------------|----------------------------------|----------------------|
+| Requirement | Identifier  Requirement                      | Developed (Yes / No) |
+|-------------|-----------------------------------------------|----------------------|
 | FR21        | Analyze disease                              | Yes                  |
 | FR19        | User authentication                          | Yes                  |
 | FR05        | Alert of contaminated water                  | Yes                  |
