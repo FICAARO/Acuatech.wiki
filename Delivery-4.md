@@ -1,12 +1,25 @@
-# ./1. Project requirements 
+# 1. Project requirements 
 
-# ./2. Infographic 
+# 2. Infographic 
 
-# ./3. System design 
+# 3. System design
 
-# ./4. Usability analysis 
 
-# ./5. Future work 
+### 3.1. Deployment Diagram
+
+![diagram](https://raw.githubusercontent.com/jero98772/toma_nota/master/clases/proyecto_integrador/diagrama_de_despliege.drawio.png)
+
+### 3.2. Component Diagram  
+
+![diagram](https://raw.githubusercontent.com/jero98772/toma_nota/master/clases/proyecto_integrador/component_diagram.drawio.png)
+
+### 3.3. Data Model 
+
+![diagram](https://raw.githubusercontent.com/jero98772/toma_nota/master/clases/proyecto_integrador/data_model.jpeg) 
+
+# 4. Usability analysis 
+
+# 5. Future work 
 
 1. **Recommendation system for products with user data**: This could enhance user experience by suggesting products based on user preferences, purchase history, or behavior patterns.
 
@@ -30,11 +43,11 @@
 
 11. **Expansion of partners beyond one**: Bringing in more partners can bring diverse expertise, resources, and perspectives, potentially accelerating growth and success.
 
-# ./6. Repository 
+# 6. Repository 
 
 [https://github.com/FICAARO/Acuatech](https://github.com/FICAARO/Acuatech)
 
-# ./7. Video 
+# 7. Video 
 
 Add the link to the video, ensuring access (YouTube, Vimeo).  
 
@@ -60,26 +73,3 @@ Evidence of the application's operation, highlighting the most important functio
 
 Evidence of the Product Owner's and/or potential users' perceptions [00:01:00 minutes].  
 
-# ./8. Project Management 
-
- 
-
-8.1. Backlog 
-
-[Requirements in the requested structure and with acceptance criteria, updated status, tasks and responsible individuals.]  
-
- 
-
- 
-
-8.2. Weekly Meetings 
-
-[Record weekly meetings (each student should answer: What did you do last week? What are you going to do this week? Are there any obstacles in the way?). Meetings with the Product Owner must be recorded. Follow-up activities with project managers should be participated in and recorded]. 
-
- 
-
- 
-
-8.3. Retrospective 
-
-[Record Sprint Restrospective after the Sprint Review. Answer the questions: What should we continue to do (best practices)? What should we start doing (process improvements)? What should we stop doing (process problems and bottlenecks)?]. 
