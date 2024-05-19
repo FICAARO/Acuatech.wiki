@@ -1,5 +1,29 @@
 # 1. Project requirements 
 
+
+| Requirement | Identifier | Requirement                      | Developed (Yes / No) |
+|-------------|-------------|----------------------------------|----------------------|
+| FR21        | Analyze disease                              | Yes                  |
+| FR19        | User authentication                          | Yes                  |
+| FR05        | Alert of contaminated water                  | Yes                  |
+| FR18        | Display auth error                           | Yes                  |
+| FR13        | Display real-time sensor status              | Yes                  |
+| FR09        | Customize fish tank                          | Yes                  |
+| FR12        | Request chatbot feedback                     | Yes                  |
+| FR14        | Automatic food release                       | Yes                  |
+| FR01        | Ensure unique username                       | Yes                  |
+| FR16        | Add products to cart                         | Yes                  |
+| FR06        | Display product details                      | Yes                  |
+| FR23        | Monitor fish tank                            | Yes                  |
+| FR02        | Display filtered products                    | Yes                  |
+| FR22        | Visualize custom fish tank                   | Yes                  |
+| FR17        | Give information about the website and more  | Yes                  |
+| FR10        | Friendly interface                           | Yes                  |
+| FR04        | Make payment                                 | Yes                  |
+| FR20        | Shop receive order                           | Yes                  |
+| FR08        | Frontend                                     | Yes                  |
+| FR07        | Deployed                                     | Yes                  |
+
 # 2. Infographic 
 
 # 3. System design
