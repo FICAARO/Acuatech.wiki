@@ -26,6 +26,7 @@
 
 # 2. Infographic 
 
+![](https://github.com/FICAARO/Acuatech/blob/main/docs/Infografia%20de%20Matriz%20Dofa%20Empresarial%20Moderno%20Amarillo%20y%20Gris.jpg?raw=true)
 # 3. System design
 
 
